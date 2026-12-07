@@ -1,0 +1,6 @@
+{
+  "name": "Alfa UDM",
+  "description": "High-performance Android download manager with multi-connection segmentation, download queue, integrated media player, and AI-powered subtitle generation and translation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
